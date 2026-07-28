@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "company": "365 Marine",
+  "marker": "Provisionamiento y servicios para buques en la Bahía de Algeciras, los 365 días del año",
+  "site": "/root/repos/web-demo-365-marine",
+  "port": 45965,
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "screenshots": [
+    "/root/repos/web-demo-365-marine/qa-report/review-desktop.png",
+    "/root/repos/web-demo-365-marine/qa-report/review-tablet.png",
+    "/root/repos/web-demo-365-marine/qa-report/review-mobile.png"
+  ],
+  "finished_at": "2026-07-28T05:32:50.757Z",
+  "next_step": "visual_review"
+}
